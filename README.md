@@ -29,7 +29,7 @@
 
 ## Qué hace
 
-| | |
+| Función | Detalle |
 | --- | --- |
 | **Importa cualquier extracto** | PDF, CSV o Excel de más de 100 bancos, con detección automática del formato. |
 | **Categoriza con IA** | Cada movimiento va a su categoría sin tocar nada. Lo que se repite se guarda como regla, y puedes crear las tuyas. |
