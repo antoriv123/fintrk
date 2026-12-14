@@ -45,13 +45,13 @@ Además: varias cuentas con transferencias entre ellas, presupuestos por sobres,
 
 <img alt="Cuatro pasos: instalar dependencias, configurar el entorno, cargar el esquema en PostgreSQL y arrancar" src=".github/assets/instalar.png" width="100%">
 
-Necesitas **Bun o Node**, un **PostgreSQL 15+** (Neon o el tuyo) y una **clave de OpenAI**.
+Necesitas **Bun o Node**, un **PostgreSQL 15+** (Neon o el tuyo) y una **clave de OpenAI**. Al arrancar, registra el primer usuario.
 
 ```bash
-bun install                                   # o: npm install
-cp .env.example .env.local                    # rellena los valores de la tabla de abajo
-psql "$DATABASE_URL" < src/lib/schema.sql     # crea las tablas
-bun run dev                                   # abre http://localhost:3000 y registra el primer usuario
+bun install                                 # o: npm install
+cp .env.example .env.local                  # rellena la tabla de abajo
+psql "$DATABASE_URL" < src/lib/schema.sql   # crea las tablas
+bun run dev                                 # abre localhost:3000
 ```
 
 | Comando | Qué hace |
